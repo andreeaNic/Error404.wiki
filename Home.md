@@ -11,5 +11,6 @@ Resurse:
     - IDE: Jupyter Notebooks
     - Limbaj: Python
     - Frameowork: Tensorflow
+    - Biblioteci: Pandas, NumPy, SciPy
 
 
