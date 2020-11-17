@@ -19,10 +19,8 @@ Project arhitecture and modules explained( see our readme and SDD)
 
 Programming Tools:
     - IDE: Jupyter Notebooks ( Collab Notebooks, DeepNote - pentru munca colaborativa)
-    - Limbaj: Python
-    - Frameowork: Tensorflow
-    - Biblioteci: Pandas, NumPy, Sklearn, Matplotlib
-
+    - Programming Language: Python
+    - Libraries: Pandas, NumPy, Sklearn, Matplotlib
 Organizational Tools: 
     - https://app.asana.com/0/1198924092890597/timeline -> for tasks assignment and team managing 
 Communication Tools:
