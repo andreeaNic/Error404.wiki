@@ -28,7 +28,7 @@ Link: https://ocw.cs.pub.ro/courses/mps/proiect/proiect-1
   * Matplotlib
 
 ## Organizational Tools: 
-* https://app.asana.com/0/1198924092890597/timeline -> for tasks assignment and team managing 
+* Asana: [link](https://app.asana.com/0/inbox/1198871915847523) -> for tasks assignment and team managing 
 ## Communication Tools:
 * our Teams channel
 
