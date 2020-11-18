@@ -26,10 +26,11 @@ Link: https://ocw.cs.pub.ro/courses/mps/proiect/proiect-1
   * NumPy, 
   * Sklearn, 
   * Matplotlib
-##Organizational Tools: 
-*https://app.asana.com/0/1198924092890597/timeline -> for tasks assignment and team managing 
-##Communication Tools:
-*our Teams channel
+
+## Organizational Tools: 
+* https://app.asana.com/0/1198924092890597/timeline -> for tasks assignment and team managing 
+## Communication Tools:
+* our Teams channel
 
 
 
