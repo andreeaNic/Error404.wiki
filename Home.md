@@ -19,7 +19,7 @@ Link: https://ocw.cs.pub.ro/courses/mps/proiect/proiect-1
 (see our readme and SDD)
 
 ## Programming Tools:
-* IDE: Jupyter Notebooks ( Collab Notebooks, DeepNote - pentru munca colaborativa)
+* IDE: Jupyter Notebooks ( Collab Notebooks, DeepNote - pentru munca colaborativa) - [link](https://deepnote.com/project/dec679ff-a63a-40bc-a632-54c3d4ee2f95)
 * Programming Language: Python
 * Libraries: 
   * Pandas, 
